@@ -1,0 +1,56 @@
+{"question": "What is the maximum line length recommended for Python code?", "gold": [8]}
+{"question": "How should one-line docstrings be written?", "gold": [257]}
+{"question": "What does the assignment expression operator := do?", "gold": [572]}
+{"question": "How do formatted string literals (f-strings) work?", "gold": [498]}
+{"question": "What is the syntax for function annotations used as type hints?", "gold": [484, 3107]}
+{"question": "How do I declare a data class with automatically generated __init__?", "gold": [557]}
+{"question": "How does the match statement for structural pattern matching work?", "gold": [634, 635, 636]}
+{"question": "What are the async and await keywords for coroutines?", "gold": [492]}
+{"question": "What does yield from do in a generator?", "gold": [380]}
+{"question": "Which operator is used for matrix multiplication?", "gold": [465]}
+{"question": "Can I use underscores in numeric literals like 1_000_000?", "gold": [515]}
+{"question": "How do positional-only parameters work with the / marker?", "gold": [570]}
+{"question": "How can CPython run without the global interpreter lock?", "gold": [703]}
+{"question": "What is the Zen of Python?", "gold": [20]}
+{"question": "How do I declare build system requirements in pyproject.toml?", "gold": [518]}
+{"question": "How do editable installs work for pyproject.toml-based builds?", "gold": [660]}
+{"question": "What is the wheel binary package format?", "gold": [427, 491]}
+{"question": "How are lightweight virtual environments created?", "gold": [405]}
+{"question": "What is the object-oriented filesystem paths module?", "gold": [428]}
+{"question": "How do I create an enumeration type?", "gold": [435]}
+{"question": "Which module provides mean and median functions?", "gold": [450]}
+{"question": "What does the with statement do?", "gold": [343]}
+{"question": "How do function decorators work?", "gold": [318]}
+{"question": "How do keyword-only arguments work?", "gold": [3102]}
+{"question": "Why did print become a function?", "gold": [3105]}
+{"question": "What is the default source file encoding in Python 3?", "gold": [3120]}
+{"question": "How do the dict union operators | and |= work?", "gold": [584]}
+{"question": "How do I remove a prefix or suffix from a string?", "gold": [616]}
+{"question": "What is the new syntax for declaring type parameters for generic classes?", "gold": [695]}
+{"question": "How do I annotate a method that returns an instance of its own class with Self?", "gold": [673]}
+{"question": "How do I type-check a dictionary with a fixed set of string keys?", "gold": [589]}
+{"question": "How do I write a type that only accepts specific literal values?", "gold": [586]}
+{"question": "How do I mark a variable as final so it cannot be reassigned?", "gold": [591]}
+{"question": "What are protocols for structural subtyping (static duck typing)?", "gold": [544]}
+{"question": "What does from __future__ import annotations change?", "gold": [563, 649, 749]}
+{"question": "How do exception groups and except* work?", "gold": [654]}
+{"question": "Which module supports IANA time zones in the standard library?", "gold": [615]}
+{"question": "What does the built-in breakpoint() function do?", "gold": [553]}
+{"question": "What does __init_subclass__ allow?", "gold": [487]}
+{"question": "Is the order of keyword arguments in **kwargs preserved?", "gold": [468]}
+{"question": "Which module should be used to generate secure tokens and passwords?", "gold": [506]}
+{"question": "When did Python 2.7 reach end of life?", "gold": [373]}
+{"question": "Why was distutils deprecated and removed?", "gold": [632]}
+{"question": "How do I add metadata to a type with Annotated?", "gold": [593]}
+{"question": "How do I type a decorator that preserves a function's parameters with ParamSpec?", "gold": [612]}
+{"question": "What is TypeGuard used for in type narrowing?", "gold": [647]}
+{"question": "How can a single-file script declare its own dependencies?", "gold": [723]}
+{"question": "What is a PEP and what is the PEP workflow?", "gold": [1]}
+{"question": "What are the coding conventions for the C code in CPython?", "gold": [7]}
+{"question": "How are names of variables and functions supposed to be written?", "gold": [8]}
+{"question": "How do I configure an ingress controller in Kubernetes?", "gold": []}
+{"question": "What is the capital city of Kazakhstan?", "gold": []}
+{"question": "How do I bake sourdough bread?", "gold": []}
+{"question": "What were the best-selling smartphones in 2019?", "gold": []}
+{"question": "How do I center a div with CSS flexbox?", "gold": []}
+{"question": "Who won the football World Cup in 2014?", "gold": []}
