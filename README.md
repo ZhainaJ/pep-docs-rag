@@ -8,8 +8,8 @@ No API keys are needed, and nothing leaves your machine.
 $ peprag ask "How do exception groups and except* work?" --no-llm -k 3
 We are proposing to introduce a new variant of the try..except syntax to simplify working with exception groups. [1] With the new syntax, an except* clause can match a subgroup of the exception group that was raised, while the remaining part is matched by following except* clauses. [1] In other words, a single exception group can cause several except* clauses to execute, but each such clause executes at most once (for all matching exceptions from the group) and each exception is either handled by exactly one clause (the first one that matches its type) or is reraised at the end. [1]
 *[1] PEP 654 — except*  https://peps.python.org/pep-0654/
- [2] PEP 654 — Extend ``except`` to Handle Exception Groups  https://peps.python.org/pep-0654/
- [3] PEP 654 — A New ``except`` Alternative  https://peps.python.org/pep-0654/
+ [2] PEP 654 — Extend except to Handle Exception Groups  https://peps.python.org/pep-0654/
+ [3] PEP 654 — A New except Alternative  https://peps.python.org/pep-0654/
 ```
 _Real output in extractive mode (no LLM). With Ollama running, a local model writes the
 answer from the same excerpts and must cite them the same way._

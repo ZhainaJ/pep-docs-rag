@@ -126,7 +126,7 @@ def load_pep(path: Path) -> Pep | None:
     header, start = parse_header(lines)
     if "PEP" not in header:
         return None
-    sections = [Section(s.title, clean_rst(s.text)) for s in split_sections(lines[start:])
+    sections = [Section(clean_rst(s.title), clean_rst(s.text)) for s in split_sections(lines[start:])
                 if s.title.strip().lower() not in SKIP_SECTIONS]
     return Pep(number=int(header["PEP"]), title=header.get("Title", ""),
                status=header.get("Status", ""), type=header.get("Type", ""),
